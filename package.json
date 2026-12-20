@@ -1,0 +1,13 @@
+{
+  "name": "nova-mirage",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Мираж — справочник законов Nova Mirage RP с ИИ-режимом",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
